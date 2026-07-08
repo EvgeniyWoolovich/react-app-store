@@ -4,6 +4,7 @@
 }
 
 .footer {
+    margin-top: 20px;
     border-top: 1px solid gray;
     padding-block: 20px;
     margin-inline: 20px;
@@ -67,12 +68,19 @@
     flex: 70% 0 0;
     height: 40px;
     border: 0;
+    padding: 5px 10px;
+}
+
+.footer__input_text:focus-visible {
+    outline: unset;
 }
 
 .footer__input_button {
     flex: 30% 0 0;
     border-radius: 0;
+    background-color: #FFF;
     border: 2px solid #000000;
+    cursor: pointer;
 }
 
 .footer__subscribe {
@@ -83,17 +91,19 @@
     display: flex;
     flex-wrap: wrap;
     max-width: 250px;
+    justify-content: space-between;
+    margin-bottom: 15px;
 }
 
 .footer__iconLink {
-    max-width: 64px;
-    max-height: 64px;
     display: block;
-    flex: 64px 0 0;
 }
 
 .footer__icon {
-
+    border-radius: 50%;
+    min-width: 30px;
+    min-height: 30px;
+    box-shadow: 0 0 4px 1px #c0c0c0;
 }
 
 .footer__copyright {
@@ -124,14 +134,11 @@
     .footer__social {
         order: 4;
         flex: 50% 0 0;
-        height: fit-content;
-        justify-content: end;
         margin-left: auto;
     }
 
     .footer__copyright {
         order: 5;
-        text-align: right;
         flex: 100% 1 1;
     }
 }
@@ -153,12 +160,13 @@
 
     .footer__company {
         order: 4;
-        max-width: 170px;
+        max-width: 90px;
         margin-left: auto;
     }
 
     .footer__social {
         order: 2;
+        max-width: 110px;
     }
 
     .footer__copyright {
@@ -187,19 +195,23 @@
 
     .footer__social {
         order: 4;
-        justify-content: center;
+        max-width: 250px;
     }
 }
 
 @media (min-width: 1000px) {
     .wrapper {
         max-width: 1160px;
-        justify-content: space-between;
     }
 
     .footer__info {
         order: 1;
         flex-basis: 250px;
+        margin-right: 8.6%;
+    }
+
+    .footer__subtitle {
+        margin-bottom: 20px;
     }
 
     .footer__logo {
@@ -213,8 +225,9 @@
 
     .footer__company {
         order: 2;
-        margin-left: 0;
+        margin-inline: 0 3%;
         flex-basis: 203px;
+        max-width: 203px;
     }
 
     .footer__title {
@@ -227,17 +240,27 @@
 
     .footer__social {
         order: 4;
-        justify-content: center;
-        margin-inline: 0;
-        flex-basis: 64px;
-        max-width: 64px;
+        flex-direction: column;
+        margin-inline: auto 20px;
+        flex-basis: unset;
+        max-width: unset;
+    }
+
+    .footer__icon {
+        min-height: 26px;
+        min-width: 26px;
     }
 
     .footer__iconLink {
-        max-height: 36px;
+        margin-bottom: 10px;
+    }
+
+    .footer__iconLink:last-child {
+        margin-bottom: 0;
     }
 
     .footer__copyright {
         text-align: center;
+        font-size: 14px;
     }
 }

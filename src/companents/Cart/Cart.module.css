@@ -1,0 +1,120 @@
+.cart,
+.cart_open {
+    position: fixed;
+    top: -100%;
+    right: 20px;
+    padding: 0 20px;
+    transition: all 0.4s;
+}
+
+.cart_open {
+    top: 70px;
+    transition: all 0.4s;
+}
+
+.cart__list {
+    list-style: none;
+    margin-top: 10px;
+    overflow: scroll;
+    height: 230px;
+}
+
+.cart__listItem {
+    font-size: 17px;
+    font-family: Monospaced, sans-serif;
+    margin-bottom: 8px;
+}
+
+.cart__menu {
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    max-width: 410px;
+    padding: 40px 34px 20px;
+    margin-inline: auto;
+    border: 1px solid #ebe9e9;
+    box-shadow: 0 4px 4px 8px rgba(0, 0, 0, 0.2), 0 4px 4px 0 rgba(0, 0, 0, 0.14), 0 4px 4px 0 rgba(0, 0, 0, 0.12);
+}
+
+.cart__title {
+    font-size: 24px;
+    font-family: Monospaced, sans-serif;
+    padding-bottom: 4px;
+    text-align: center;
+}
+
+.cart__subtitle {
+    font-size: 20px;
+    font-family: Monospaced, sans-serif;
+    text-align: center;
+}
+
+.cart__dateWrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-block: 4px;
+}
+
+.cart__date {
+    font-size: 17px;
+    font-family: Monospaced, sans-serif;
+}
+
+.cart__time {
+    font-size: 17px;
+    font-family: Monospaced, sans-serif;
+}
+
+.cart__result {
+    font-family: Monospaced, sans-serif;
+    font-size: 17px;
+}
+
+.cart__subtotal,
+.cart__tax {
+    font-family: Monospaced, sans-serif;
+    font-size: 17px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 3px;
+}
+
+.cart__tax {
+    margin-bottom: 0;
+}
+
+.cart__total {
+    font-family: Monospaced, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cart__nameWrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3px;
+}
+
+.cart__name {
+    max-width: 190px;
+    text-align: right;
+    width: 100%;
+}
+
+.cart__price {
+    text-align: right;
+}
+
+.cart__buy {
+    margin-left: auto;
+    margin-top: 6px;
+    display: block;
+    border: 2px solid #7c7979;
+    cursor: pointer;
+    background-color: #FFFFFF;
+    padding: 8px 30px;
+    border-radius: 10px;
+    font-size: 17px;
+}

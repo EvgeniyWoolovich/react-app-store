@@ -1,0 +1,40 @@
+.card__button {
+    border: 1px solid #ebe9e9;
+    cursor: pointer;
+    background-color: #FFFFFF;
+    font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+    font-size: 18px;
+    padding: 5px 20px;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.card__button:hover {
+    background-color: #e7e1e1;
+}
+
+.card__buttonWrapper {
+    display: flex;
+    max-width: 100px;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card__toggle {
+    max-width: 34px;
+    align-items: center;
+    width: 100%;
+    border: 1px solid #ebe9e9;
+    cursor: pointer;
+    background-color: #FFFFFF;
+    font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+    font-size: 18px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.card__toggle:hover {
+    background-color: #e7e1e1;
+}

@@ -1,0 +1,17 @@
+.wrapper {
+    max-width: 600px;
+    padding: 20px;
+    margin-inline: auto;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+@media (min-width: 680px) {
+    .wrapper {
+        max-width: unset;
+        margin-inline: auto;
+        color: #3a306cff;
+    }
+}

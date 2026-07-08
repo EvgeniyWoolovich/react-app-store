@@ -1,29 +1,11 @@
-<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g filter="url(#filter0_dd_237_1774)">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_237_1774)">
-<circle cx="32" cy="24" r="12" fill="white"/>
-<path d="M39.7214 25.6469L31.985 31L24.2487 25.6469C24.145 25.5743 24.068 25.4723 24.0289 25.3555C23.9897 25.2388 23.9904 25.1132 24.0308 24.9968L24.917 22.3825L26.6894 17.1885C26.7066 17.1461 26.734 17.1083 26.7694 17.0778C26.8269 17.0278 26.9021 17 26.98 17C27.058 17 27.1331 17.0278 27.1907 17.0778C27.228 17.1122 27.2555 17.155 27.2706 17.2023L29.043 22.3825H34.927L36.6995 17.1885C36.7167 17.1461 36.7441 17.1083 36.7794 17.0778C36.837 17.0278 36.9121 17 36.9901 17C37.068 17 37.1432 17.0278 37.2007 17.0778C37.2381 17.1122 37.2656 17.155 37.2806 17.2023L39.0531 22.3963L39.9757 24.9968C40.0124 25.1168 40.0074 25.2448 39.9616 25.3619C39.9158 25.4791 39.8316 25.579 39.7214 25.6469V25.6469Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+<circle cx="12" cy="12" r="12" fill="white"/>
+<path d="M19.7214 13.6469L11.985 19L4.24868 13.6469C4.14496 13.5743 4.06803 13.4723 4.02889 13.3555C3.98974 13.2388 3.9904 13.1132 4.03075 12.9968L4.91698 10.3825L6.68945 5.18847C6.70664 5.14615 6.73401 5.10825 6.76935 5.07781C6.82691 5.02776 6.90206 5 6.98001 5C7.05797 5 7.13312 5.02776 7.19068 5.07781C7.228 5.11216 7.2555 5.15501 7.27058 5.2023L9.04305 10.3825H14.927L16.6995 5.18847C16.7167 5.14615 16.7441 5.10825 16.7794 5.07781C16.837 5.02776 16.9121 5 16.9901 5C17.068 5 17.1432 5.02776 17.2007 5.07781C17.2381 5.11216 17.2656 5.15501 17.2806 5.2023L19.0531 10.3963L19.9757 12.9968C20.0124 13.1168 20.0074 13.2448 19.9616 13.3619C19.9158 13.4791 19.8316 13.579 19.7214 13.6469V13.6469Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <defs>
-<filter id="filter0_dd_237_1774" x="0" y="0" width="64" height="64" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feMorphology radius="4" operator="erode" in="SourceAlpha" result="effect1_dropShadow_237_1774"/>
-<feOffset dy="8"/>
-<feGaussianBlur stdDeviation="12"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0.0941176 0 0 0 0 0.152941 0 0 0 0 0.294118 0 0 0 0.08 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_237_1774"/>
-<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feMorphology radius="6" operator="erode" in="SourceAlpha" result="effect2_dropShadow_237_1774"/>
-<feOffset dy="6"/>
-<feGaussianBlur stdDeviation="6"/>
-<feColorMatrix type="matrix" values="0 0 0 0 0.0941176 0 0 0 0 0.152941 0 0 0 0 0.294118 0 0 0 0.12 0"/>
-<feBlend mode="normal" in2="effect1_dropShadow_237_1774" result="effect2_dropShadow_237_1774"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_237_1774" result="shape"/>
-</filter>
 <clipPath id="clip0_237_1774">
-<rect width="24" height="24" fill="white" transform="translate(20 12)"/>
+<rect width="24" height="24" fill="white"/>
 </clipPath>
 </defs>
 </svg>

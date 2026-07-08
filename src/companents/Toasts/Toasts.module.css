@@ -1,0 +1,14 @@
+.toast__wrapper {
+    position: fixed;
+    top: 60px;
+    left: 20px;
+    max-width: 330px;
+    width: 100%;
+}
+
+.toast__innerWrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+}

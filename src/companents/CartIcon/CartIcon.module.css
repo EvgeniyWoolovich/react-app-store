@@ -1,0 +1,33 @@
+.cart {
+    position: relative;
+    max-width: 30px;
+    width: 100%;
+    min-height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    box-shadow: 0 0 4px 1px #c0c0c0;
+    cursor: pointer;
+    margin-inline: auto 22px;
+}
+
+.cart__image {
+    width: 100%;
+    max-width: 22px;
+    max-height: 22px;
+    min-width: 22px;
+}
+
+.cart__count {
+    position: absolute;
+    background-color: white;
+    font-size: 13px;
+    border-radius: 50%;
+    min-width: 16px;
+    min-height: 16px;
+    text-align: center;
+    border: 1px solid #c0c0c0;
+    top: -5px;
+    right: -9px;
+}
