@@ -1,32 +1,26 @@
 import s from './Toast.module.css'
-import React, {useEffect, useState} from "react";
-import {ToastInfo, ToastStatus} from "../../type/type";
+import React, {useEffect} from "react";
 import cart from "../../assets/cart.svg";
+import {ToastInfo} from "../../type/type";
+import {useStore} from "../../hooks/useStore";
 
 type PropsType = {
     toast: ToastInfo,
-    setToastDispatcher: React.Dispatch<React.SetStateAction<ToastInfo[]>>,
 }
 
-export const Toast = ({setToastDispatcher, toast}: PropsType) => {
-    const [isEnableToast, setIsEnableToast] = useState<boolean>(false)
+export const Toast = ({toast}: PropsType) => {
+    const {setToast, deleteToast, hideToast, showToast} = useStore()
     const closeToast = (name: string): void => {
-        setToastDispatcher(prev =>
-            prev.map(toast =>
-                toast.name === name
-                    ? {...toast, status: ToastStatus.statusOff}
-                    : toast
-            )
-        );
-        setIsEnableToast(false)
+        setToast(name)
+        hideToast(name)
     };
 
     const clearToast = (name: string) => {
-        setToastDispatcher(prev => prev.filter((toast) => toast.name !== name));
+        deleteToast(name)
     }
 
     useEffect(() => {
-        setIsEnableToast(toast.status === ToastStatus.statusOn)
+        showToast(toast.name)
         const timer = setTimeout(() => {
                 closeToast(toast.name);
                 clearToast(toast.name)
@@ -37,10 +31,10 @@ export const Toast = ({setToastDispatcher, toast}: PropsType) => {
         return () => {
             clearTimeout(timer)
         };
-    }, [toast.status]);
+    }, [toast.isVisible]);
 
     return (
-        <div className={isEnableToast ? s.toast_open : s.toast_close}>
+        <div className={toast.isVisible ? s.toast_open : s.toast_close}>
             <div className={s.toast__name}>"{toast.name}"</div>
             <div className={s.toast__note}>
                 add to Cart

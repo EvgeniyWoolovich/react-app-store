@@ -1,4 +1,4 @@
-import {ToastInfo, ToastStatus} from "../type/type";
+import {ToastInfo} from "../type/type";
 
 export const addToast = (toasts: ToastInfo[], toastName: string): ToastInfo[] => {
     const copyToast: ToastInfo[] = [...toasts]
@@ -6,14 +6,14 @@ export const addToast = (toasts: ToastInfo[], toastName: string): ToastInfo[] =>
         return [{
             name: toastName,
             timeToOff: 3000,
-            status: ToastStatus.statusOn
+            isVisible: false
         }]
     }
 
     copyToast.push({
         name: toastName,
         timeToOff: 3000,
-        status: ToastStatus.statusOn
+        isVisible: false
     })
     return copyToast
 }

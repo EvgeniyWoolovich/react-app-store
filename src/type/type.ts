@@ -41,15 +41,10 @@ type ItemInfo = {
     itemType: ItemType
 }
 
-export enum ToastStatus {
-    statusOff = 'disable',
-    statusOn = 'enabled'
-}
-
 type ToastInfo = {
     name: string,
     timeToOff: number,
-    status: ToastStatus.statusOff | ToastStatus.statusOn
+    isVisible: boolean
 }
 
 export type {Price, Image, Rarity, Set, ItemType, Colors, ItemInfo, ToastInfo}

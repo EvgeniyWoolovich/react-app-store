@@ -5,14 +5,8 @@ import {Card} from "../Card/Card";
 import {Skeleton} from "../Skeleton/Skeleton";
 import {Toasts} from "../Toasts/Toasts";
 import {ItemInfo, ToastInfo} from "../../type/type";
-import {StorageGood} from "../../type/typeStorageGoods";
 
-type PropsType = {
-    goods: StorageGood[]
-    setGoodsDispatcher: React.Dispatch<React.SetStateAction<StorageGood[]>>,
-}
-
-export const Main = ({setGoodsDispatcher, goods}: PropsType) => {
+export const Main = () => {
     const [loading, setLoading] = useState<boolean>(true)
     const [data, setData] = useState<ItemInfo[]>([])
     const [loadData, setLoadData] = useState<ItemInfo[]>([])
@@ -73,19 +67,12 @@ export const Main = ({setGoodsDispatcher, goods}: PropsType) => {
                     return (
                         <Card
                             dataCard={card}
-                            setGoodsDispatcher={setGoodsDispatcher}
-                            setToastDispatcher={setToasts}
-                            toasts={toasts}
-                            item={goods.find((item: StorageGood): boolean => item.id === card.id)}
                             key={card.id}
                         />
                     )
                 })
             }
-            <Toasts
-                toasts={toasts}
-                setToastDispatcher={setToasts}
-            />
+            <Toasts/>
         </div>
     )
 }

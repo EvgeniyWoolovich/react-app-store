@@ -1,21 +1,18 @@
 import React from "react";
 import s from "./Button.module.css";
-import {addGoodInStorage} from "../../utils/storageUtils";
 import {ItemInfo, ToastInfo} from "../../type/type";
-import {StorageGood} from "../../type/typeStorageGoods";
-import {addToast} from "../../utils/toastUtils";
+import {useStore} from "../../hooks/useStore";
 
 type PropsType = {
     card: ItemInfo,
-    setGoodsDispatcher: React.Dispatch<React.SetStateAction<StorageGood[]>>,
-    setToastDispatcher: React.Dispatch<React.SetStateAction<ToastInfo[]>>,
-    toasts: ToastInfo[],
 }
 
-export const ButtonAddToCard = ({card, setGoodsDispatcher, setToastDispatcher, toasts} : PropsType) => {
+export const ButtonAddToCard = ({card} : PropsType) => {
+    const {addGoodInStorage, setToast} = useStore()
+
     const handleClick = (card: ItemInfo): void => {
-        setToastDispatcher(addToast(toasts, card.name))
-        setGoodsDispatcher(addGoodInStorage(card))
+        setToast(card.name)
+        addGoodInStorage(card)
     }
 
     return (

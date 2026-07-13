@@ -1,22 +1,18 @@
+import React from "react";
 import s from './Cart.module.css'
 import {StorageGood} from "../../type/typeStorageGoods";
-import React from "react";
 import {ButtonsChangeInCart} from "../Button/ButtonsChangeInCart";
+import {useStore} from "../../hooks/useStore";
 
-type PropType = {
-    goods: StorageGood[],
-    isOpen: boolean,
-    setGoodsDispatcher: React.Dispatch<React.SetStateAction<StorageGood[]>>,
-}
-
-export const Cart = ({goods, isOpen, setGoodsDispatcher}: PropType) => {
-    const subtotalPrice = goods.reduce((acc, currentValue) => acc + (Number(currentValue.price) * currentValue.count), 0)
-    const tax = Number(((subtotalPrice / 100) * 8.875).toFixed(2))
-    const date = new Date().toDateString()
-    const time = new Date().toLocaleTimeString()
+export const Cart = () => {
+    const {goods, isOpenCart} = useStore()
+    const subtotalPrice: number = goods.reduce((acc, currentValue) => acc + (Number(currentValue.price) * currentValue.count), 0)
+    const tax: number = Number(((subtotalPrice / 100) * 8.875).toFixed(2))
+    const date: string = new Date().toDateString()
+    const time: string = new Date().toLocaleTimeString()
 
     return (
-        <div className={isOpen ? s.cart_open : s.cart}>
+        <div className={isOpenCart ? s.cart_open : s.cart}>
             <div className={s.cart__menu}>
                 <div className={s.row}>
                     ===================================
@@ -29,8 +25,12 @@ export const Cart = ({goods, isOpen, setGoodsDispatcher}: PropType) => {
                     ===================================
                 </div>
                 <div className={s.cart__dateWrapper}>
-                    <p className={s.cart__date}>Date: {date}</p>
-                    <p className={s.cart__time}>Time: {time}</p>
+                    <p className={s.cart__date}>Date:
+                        {date}
+                    </p>
+                    <p className={s.cart__time}>Time:
+                        {time}
+                    </p>
                 </div>
                 <div className={s.row}>
                     ===================================
@@ -39,7 +39,7 @@ export const Cart = ({goods, isOpen, setGoodsDispatcher}: PropType) => {
                     {goods.map((good: StorageGood) => {
                         return <li className={s.cart__listItem} key={good.id}>
                             <div className={s.cart__nameWrapper}>
-                                <ButtonsChangeInCart good={good} setGoodsDispatcher={setGoodsDispatcher}/>
+                                <ButtonsChangeInCart good={good}/>
                                 <div className={s.cart__name}>
                                     {good.name}
                                 </div>
@@ -56,11 +56,15 @@ export const Cart = ({goods, isOpen, setGoodsDispatcher}: PropType) => {
                 <div>
                     <p className={s.cart__subtotal}>
                         Subtotal:
-                        <span>${subtotalPrice}</span>
+                        <span>
+                            ${subtotalPrice}
+                        </span>
                     </p>
                     <p className={s.cart__tax}>
                         Tax (8.875%):
-                        <span>${tax}</span>
+                        <span>
+                            ${tax}
+                        </span>
                     </p>
                 </div>
                 <div className={s.row}>
@@ -68,7 +72,9 @@ export const Cart = ({goods, isOpen, setGoodsDispatcher}: PropType) => {
                 </div>
                 <p className={s.cart__total}>
                     Total:
-                    <span>${(subtotalPrice + tax).toFixed(2)}</span>
+                    <span>
+                        ${(subtotalPrice + tax).toFixed(2)}
+                    </span>
                 </p>
                 <div className={s.row}>
                     ===================================

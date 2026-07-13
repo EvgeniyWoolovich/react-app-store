@@ -1,24 +1,17 @@
+import React from "react";
 import s from './Header.module.css'
 import logo from '../../assets/site_logo.svg'
 import {CartIcon} from "../CartIcon/CartIcon";
-import {StorageGood} from "../../type/typeStorageGoods";
-import React, {SetStateAction} from "react";
+import {useStore} from "../../hooks/useStore";
 
-type PropType = {
-    goods: StorageGood[],
-    setIsOpenCartDispatcher: React.Dispatch<SetStateAction<boolean>>
-}
-
-export const Header = ({goods, setIsOpenCartDispatcher}: PropType) => {
-    const handelToggle = () => {
-        setIsOpenCartDispatcher(prevState => !prevState)
-    }
+export const Header = () => {
+    const {setStatusCart} = useStore()
 
     return (
         <header className={s.header}>
             <div className={s.wrapper}>
                 <img className={s.header__logo} src={logo} alt="Site Logo"/>
-                <CartIcon goods={goods} onclick={handelToggle} />
+                <CartIcon onclick={() => setStatusCart()} />
                 <nav className={s.header__nav}>
                     <ul className={s.header__menu}>
                         <li className={s.header__listItem}>

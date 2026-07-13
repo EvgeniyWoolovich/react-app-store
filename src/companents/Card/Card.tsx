@@ -1,20 +1,20 @@
 import s from './Card.module.css'
-import React, {useState} from "react";
-import {ItemInfo, ToastInfo} from "../../type/type";
+import React from "react";
+import {ItemInfo} from "../../type/type";
 import {StorageGood} from "../../type/typeStorageGoods";
 import {backgroundCreate} from "../../utils/backgroundCreate";
 import {ButtonAddToCard} from "../Button/ButtonAddToCard";
 import {ButtonsChangeInCart} from "../Button/ButtonsChangeInCart";
+import {useStore} from "../../hooks/useStore";
 
 type PropsType = {
     dataCard: ItemInfo,
-    setGoodsDispatcher: React.Dispatch<React.SetStateAction<StorageGood[]>>,
-    setToastDispatcher: React.Dispatch<React.SetStateAction<ToastInfo[]>>,
-    toasts: ToastInfo[],
-    item?: StorageGood,
 }
 
-export const Card = ({dataCard, setGoodsDispatcher, setToastDispatcher, toasts, item}: PropsType) => {
+export const Card = ({dataCard}: PropsType) => {
+    const {goods} = useStore()
+    const item = goods.find((item: StorageGood): boolean => item.id === dataCard.id)
+
     return (
         <div className={s.card}>
             <img
@@ -33,13 +33,9 @@ export const Card = ({dataCard, setGoodsDispatcher, setToastDispatcher, toasts, 
                     !!item
                         ? <ButtonsChangeInCart
                             good={item}
-                            setGoodsDispatcher={setGoodsDispatcher}
                         />
                         : <ButtonAddToCard
                             card={dataCard}
-                            setGoodsDispatcher={setGoodsDispatcher}
-                            setToastDispatcher={setToastDispatcher}
-                            toasts={toasts}
                         />
                 }
                 <div className={s.card__count}>
